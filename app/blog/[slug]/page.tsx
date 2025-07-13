@@ -99,6 +99,15 @@ export default function BlogPost({ params }: BlogPostParams) {
         <p>A member of the 2025 CCA cyberpatriot team, and some of my experiences</p>
       `,
     },
+    "sophia": {
+      title: "Sophia",
+      date: "July 13, 2025",
+      author: "Chris Cao",
+      image: "/sophia.jpg?height=600&width=1200",
+      content: `
+        <p>this person is not a very intellegent individual and is very vertically challenged</p>
+      `,
+    },
   };
   
   // Get the post data for the current slug
