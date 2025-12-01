@@ -108,6 +108,15 @@ export default function BlogPost({ params }: BlogPostParams) {
         <p>this person is not a very intellegent individual and is very vertically challenged</p>
       `,
     },
+    "wellington": {
+      title: "Cooking",
+      date: "November 27, 2025",
+      author: "Chris Cao",
+      image: "/wellington.jpg?height=600&width=1200",
+      content: `
+        <p>For thanksgiving this year, I cooked a bunch of food for my family, and this is one of the dishes I made</p>
+      `,
+    },
   };
   
   // Get the post data for the current slug

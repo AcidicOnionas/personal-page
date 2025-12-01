@@ -74,5 +74,12 @@ const allPosts = [
     date: "April 1, 2025",
     image: "/NoSanityWriteup/NoSanity.png?height=400&width=600",
     excerpt: "Writeup for n0s4n1ty 1 from picoCTF2025",
+  },
+  {
+    title: "Thanksgiving 2025 dish",
+    slug: "wellington",
+    date: "November 27, 2025",
+    image: "/wellington.jpg?height=400&width=600",
+    excerpt: "Thanskgiving cooking dish",
   }
 ]
